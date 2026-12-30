@@ -1,0 +1,39 @@
+{
+    "features": [
+        "rainfall_mm",
+        "soil_quality_index",
+        "farm_size_hectares",
+        "sunlight_hours",
+        "fertilizer_kg"
+    ],
+    "target": "crop_yield",
+    "training_ranges": {
+        "rainfall_mm": {
+            "min": 500.0,
+            "max": 2000.0
+        },
+        "soil_quality_index": {
+            "min": 1.0,
+            "max": 10.0
+        },
+        "farm_size_hectares": {
+            "min": 10.0,
+            "max": 1000.0
+        },
+        "sunlight_hours": {
+            "min": 4.0,
+            "max": 12.0
+        },
+        "fertilizer_kg": {
+            "min": 102.0,
+            "max": 3000.0
+        }
+    },
+    "metrics": {
+        "MAE": 0.24319513924681554,
+        "MSE": 0.0817605824141062,
+        "RMSE": 0.2859380744393901,
+        "R2": 0.9999961820468685,
+        "Adjusted_R2": 0.9999961499092158
+    }
+}
